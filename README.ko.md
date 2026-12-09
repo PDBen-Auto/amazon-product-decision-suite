@@ -1,20 +1,5 @@
 # Amazon 상품 의사결정 게이트웨이
 
-<!-- product-guide:20261209:start -->
-
-## 워크플로 선택 기준
-
-### `amazon-product-decision-gateway`
-
-승인된 비공개 서비스를 가진 팀을 위해 챗봇 의견에 비식별 요청 검증과 실제 서비스 응답 확인을 더합니다.
-
-**사례 결과와 제한.** 수납품 500개 합성 요청으로 비식별 인계를 보여줍니다. 비공개 엔진은 실제 설정·권한이 필요하며 결정을 조작하지 않습니다.
-
-[공식 Skill 경로](https://github.com/PDBen-Auto/amazon-product-decision-suite/blob/main/SKILL.md) · [영어 사례](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/en.html) · [중국어 사례](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/zh-CN.html)
-
-<!-- product-guide:20261209:end -->
-
-
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 사용자가 명시한 출력 언어를 따르고, 지정이 없으면 요청 언어를 따릅니다. 명령, 스킬 ID, JSON 키, 열거값, 단위와 원문 인용은 유지합니다. 번역과 원문을 구분하고 언어로 국가, 통화, 관할을 추정하지 않습니다. 전체 명세의 관련 자료를 읽고 기존 검증과 권한 조건을 적용합니다.

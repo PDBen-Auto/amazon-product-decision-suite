@@ -1,20 +1,5 @@
 # Amazon 商品判断ゲートウェイ
 
-<!-- product-guide:20261209:start -->
-
-## このワークフローを選ぶ理由
-
-### `amazon-product-decision-gateway`
-
-許可済みの専用サービスを持つチーム向け。チャットの意見に加え、匿名化した要求と実際の応答を検証します。
-
-**事例の結果と制約.** 収納品500個の合成要求で匿名化引継ぎを示します。専用エンジンには実際の設定・権限が必要で、判定は捏造しません。
-
-[正式な Skill 入口](https://github.com/PDBen-Auto/amazon-product-decision-suite/blob/main/SKILL.md) · [英語の事例](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/en.html) · [中国語の事例](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/zh-CN.html)
-
-<!-- product-guide:20261209:end -->
-
-
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ユーザーが明示した言語で出力し、指定がなければ依頼文の言語に従います。コマンド、スキル ID、JSON キー、列挙値、単位、引用原文は保持します。翻訳と原文を分け、言語から国・通貨・法域を推定しません。詳細仕様の該当資料を読み、既存の検証と権限確認を適用します。

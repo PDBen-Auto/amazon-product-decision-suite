@@ -1,20 +1,5 @@
 # Gateway de decisão de produto Amazon
 
-<!-- product-guide:20261209:start -->
-
-## Quando escolher este fluxo
-
-### `amazon-product-decision-gateway`
-
-Para equipes com serviço privado autorizado: valida solicitações sem dados sensíveis e respostas reais, além de uma opinião do chatbot.
-
-**Resultado e limites do caso.** Solicitação sintética de 500 organizadores: entrega sem dados sensíveis. O motor privado exige acesso configurado; nenhuma decisão inventada.
-
-[Entrada oficial do Skill](https://github.com/PDBen-Auto/amazon-product-decision-suite/blob/main/SKILL.md) · [Caso em inglês](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/en.html) · [Caso em chinês](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/zh-CN.html)
-
-<!-- product-guide:20261209:end -->
-
-
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Use o idioma explicitamente solicitado; caso contrário, siga o idioma do pedido. Preserve comandos, identificadores, chaves JSON, valores enumerados, unidades e citações originais. Distinga traduções e originais. Não deduza país, moeda ou jurisdição pelo idioma. Leia as referências detalhadas relevantes e mantenha todas as verificações e autorizações existentes.

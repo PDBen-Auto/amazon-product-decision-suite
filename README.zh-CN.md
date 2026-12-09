@@ -1,20 +1,5 @@
 # Amazon 产品私有决策网关
 
-<!-- product-guide:20261209:start -->
-
-## 如何选择此工作流
-
-### `amazon-product-decision-gateway`
-
-面向已获私有服务授权的团队：比直接问 AI 是否立项多做脱敏请求校验及真实服务回执核验。
-
-**案例结果及限制.** 500 件收纳品合成请求展示脱敏交接。私有引擎需真实配置与授权，案例不伪造服务决策。
-
-[正式 Skill 入口](https://github.com/PDBen-Auto/amazon-product-decision-suite/blob/main/SKILL.md) · [英文案例](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/en.html) · [中文案例](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/zh-CN.html)
-
-<!-- product-guide:20261209:end -->
-
-
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 按用户明确指定的语言输出，否则跟随请求语言。保留命令、技能 ID、JSON 键、枚举值、单位和来源原文；翻译与原文分开，不通过语言推定国家、币种或司法辖区。先读取完整规范中与任务相关的详细引用，执行原有校验和授权要求。
