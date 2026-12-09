@@ -1,5 +1,20 @@
 # Pasarela de decisión de producto Amazon
 
+<!-- product-guide:20261209:start -->
+
+## Cuándo elegir este flujo
+
+### `amazon-product-decision-gateway`
+
+Para equipos con servicio privado autorizado: valida solicitudes depuradas y respuestas reales, más allá de una opinión del chatbot.
+
+**Resultado y límites del caso.** Solicitud sintética de 500 organizadores: entrega depurada. El motor privado exige acceso configurado; no se inventa una decisión.
+
+[Entrada oficial del Skill](https://github.com/PDBen-Auto/amazon-product-decision-suite/blob/main/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/en.html) · [Caso en chino](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Usa el idioma solicitado expresamente; si no se indica, sigue el de la petición. Conserva comandos, identificadores, claves JSON, valores enumerados, unidades y citas originales. Separa traducciones y originales. No deduzcas país, moneda ni jurisdicción por el idioma. Lee las referencias detalladas pertinentes y conserva todos los controles y permisos existentes.

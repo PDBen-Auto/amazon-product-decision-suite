@@ -1,4 +1,19 @@
 <!-- skill-i18n:start -->
+
+<!-- product-guide:20261209:start -->
+
+## Choose this workflow
+
+### `amazon-product-decision-gateway`
+
+For teams with an authorized private service: validate a sanitized request and verify its actual receipt, beyond asking a chatbot for a Go/No-Go opinion.
+
+**Worked result and limits.** Synthetic 500-unit storage-item request shows the sanitized handoff. The private engine requires real configured access; the case does not fabricate a service decision.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/amazon-product-decision-suite/blob/main/SKILL.md) · [English case](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/en.html) · [Chinese case](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ### Complete specification

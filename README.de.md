@@ -1,5 +1,20 @@
 # Amazon-Produktentscheidungs-Gateway
 
+<!-- product-guide:20261209:start -->
+
+## Wann dieser Workflow passt
+
+### `amazon-product-decision-gateway`
+
+Für Teams mit autorisiertem Privatdienst: Bereinigte Anfragen und tatsächliche Empfangsbestätigungen werden geprüft, über eine Chatbot-Meinung hinaus.
+
+**Fallergebnis und Grenzen.** Synthetische Anfrage für 500 Aufbewahrungsartikel zeigt die bereinigte Übergabe. Der Privatdienst benötigt echten Zugang; kein erfundenes Dienstergebnis.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/amazon-product-decision-suite/blob/main/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/en.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/skillhub-cases/amazon-product-decision-gateway/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Die ausdrücklich gewünschte Ausgabesprache verwenden, sonst der Sprache der Anfrage folgen. Befehle, Skill-IDs, JSON-Schlüssel, Enumerationswerte, Einheiten und Originalzitate unverändert lassen. Übersetzungen kennzeichnen. Land, Währung und Rechtsordnung nicht aus der Sprache ableiten. Relevante Detailreferenzen lesen und sämtliche bestehenden Prüfungen und Berechtigungsgrenzen einhalten.
